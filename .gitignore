@@ -5,3 +5,8 @@ __pycache__/
 
 test*/
 CLAUDE.md
+
+# PyInstaller build artifacts
+dist/
+build/
+*.spec

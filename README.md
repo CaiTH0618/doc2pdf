@@ -10,7 +10,13 @@ A Python command-line tool that converts `.doc` / `.docx` files to PDF using Mic
 - Support for password-protected documents
 - Recursive directory scanning with output structure mirroring
 
-## Requirements
+## Installation
+
+### Option A: Download the executable (recommended)
+
+Download `doc2pdf.exe` from [GitHub Releases](../../releases). No Python installation required — just run it from the command line.
+
+### Option B: Run from source
 
 | Requirement | Details |
 |---|---|
@@ -18,6 +24,8 @@ A Python command-line tool that converts `.doc` / `.docx` files to PDF using Mic
 | Microsoft Word | Must be installed (uses COM automation) |
 | Python | 3.x |
 | Dependencies | `pip install -r requirements.txt` |
+
+See [BUILDING.md](BUILDING.md) for instructions on building the executable from source.
 
 ## Usage
 

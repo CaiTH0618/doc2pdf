@@ -1,5 +1,8 @@
-# Python dependency: COM interface to Microsoft Word
+# Runtime dependency: COM interface to Microsoft Word
 pywin32==311
+
+# Build dependency: package doc2pdf into a standalone .exe
+pyinstaller==6.20.0
 
 # System requirement: Microsoft Word must be installed.
 # doc2pdf drives Word via COM automation (win32com.client.Dispatch("Word.Application")).

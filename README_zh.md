@@ -10,7 +10,13 @@
 - 支持密码保护的文档
 - 递归扫描目录，输出目录结构与源目录保持一致
 
-## 环境要求
+## 安装
+
+### 方式一：下载可执行文件（推荐）
+
+从 [GitHub Releases](../../releases) 下载 `doc2pdf.exe`，无需安装 Python，直接在命令行使用。
+
+### 方式二：从源码运行
 
 | 依赖项 | 说明 |
 |---|---|
@@ -18,6 +24,8 @@
 | Microsoft Word | 必须已安装（通过 COM 自动化调用） |
 | Python | 3.x |
 | Python 依赖 | `pip install -r requirements.txt` |
+
+从源码构建可执行文件的方法，请参见 [BUILDING_zh.md](BUILDING_zh.md)。
 
 ## 使用方法
 
